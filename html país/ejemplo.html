@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>México</title>
+
+    <style>
+        body{
+            font-family: Arial;
+            background-color: #f2f2f2;
+        }
+
+        h1{
+            color: green;
+            text-align: center;
+        }
+
+        h2{
+            color: red;
+        }
+
+        table{
+            border-collapse: collapse;
+            width: 60%;
+        }
+
+        table, th, td{
+            border: 1px solid black;
+            padding: 8px;
+        }
+    </style>
+
+</head>
+
+<body>
+
+<h1>País: México</h1>
+
+<h2>Bandera</h2>
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/fc/Flag_of_Mexico.svg" width="300">
+
+<h2>Lugares Turísticos</h2>
+<ul>
+<li>Chichén Itzá</li>
+<li>Cancún</li>
+<li>Ciudad de México</li>
+<li>Teotihuacán</li>
+</ul>
+
+<h2>Gastronomía</h2>
+<p>
+La gastronomía mexicana es una de las más reconocidas del mundo.
+Entre sus platos más famosos se encuentran los tacos, enchiladas,
+tamales y guacamole.
+</p>
+
+<h3>Comidas típicas</h3>
+<ol>
+<li>Tacos</li>
+<li>Enchiladas</li>
+<li>Guacamole</li>
+<li>Tamales</li>
+</ol>
+
+<h2>Cultura</h2>
+
+<h3>Música</h3>
+<p>
+La música tradicional incluye el mariachi y la música ranchera,
+muy representativa del país.
+</p>
+
+<h3>Vestimenta</h3>
+<p>
+Los trajes típicos incluyen vestidos coloridos bordados y
+sombreros tradicionales como el sombrero charro.
+</p>
+
+<h2>Información General</h2>
+
+<table>
+<tr>
+<th>Capital</th>
+<th>Idioma</th>
+<th>Moneda</th>
+<th>Población</th>
+</tr>
+
+<tr>
+<td>Ciudad de México</td>
+<td>Español</td>
+<td>Peso mexicano</td>
+<td>126 millones</td>
+</tr>
+</table>
+
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+</body>
+</html>
